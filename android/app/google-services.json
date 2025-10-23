@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "894370770265",
+    "project_id": "expensex-c1368",
+    "storage_bucket": "expensex-c1368.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894370770265:android:48292eea8baebd4b8f7048",
+        "android_client_info": {
+          "package_name": "com.expensify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "894370770265-46ak1c0pqgnd4f6td0ndbh4h0m262885.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvlWEXYYp2zShEwU9NZUBQkmnSaICXcx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "894370770265-46ak1c0pqgnd4f6td0ndbh4h0m262885.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
